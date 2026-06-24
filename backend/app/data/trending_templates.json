@@ -1,0 +1,252 @@
+{
+  "categories": {
+    "comedy": {
+      "name": "搞笑",
+      "icon": "😂",
+      "hot_score": 95,
+      "trend_direction": "up",
+      "templates": [
+        {
+          "id": "comedy_1",
+          "name": "预期违背型",
+          "hook": "前3秒制造强烈预期",
+          "structure": "铺垫(5s) → 强化预期(3s) → 突然反转(5s) → 反应放大(5s)",
+          "emotion_curve": "平→升→急转→高潮",
+          "bgm_style": "轻快→骤停→搞笑音效",
+          "tags": ["反转", "预期违背", "搞笑"],
+          "example_description": "一个看起来要发生的严肃/浪漫场景，突然出现完全意想不到的搞笑结局"
+        },
+        {
+          "id": "comedy_2",
+          "name": "社死现场型",
+          "hook": "尴尬场景第一视角",
+          "structure": "日常场景(3s) → 尴尬事件(5s) → 反应(5s) → 余波(5s)",
+          "emotion_curve": "平→尴尬峰值→尴尬缓解",
+          "bgm_style": "日常→停顿→尴尬音效",
+          "tags": ["社死", "尴尬", "真实"],
+          "example_description": "公共场合发生的尴尬事，当事人和旁观者的反应反差"
+        },
+        {
+          "id": "comedy_3",
+          "name": "模仿对比型",
+          "hook": "对比反差画面",
+          "structure": "普通人版本(5s) → 专业/搞笑版本(10s) → 结果对比(5s)",
+          "emotion_curve": "好奇→对比冲击→会心一笑",
+          "bgm_style": "双音轨切换",
+          "tags": ["对比", "模仿", "翻拍"],
+          "example_description": "同一件事，普通人和大神/搞笑版本的天差地别"
+        }
+      ]
+    },
+    "knowledge": {
+      "name": "知识科普",
+      "icon": "🧠",
+      "hot_score": 88,
+      "trend_direction": "up",
+      "templates": [
+        {
+          "id": "knowledge_1",
+          "name": "冷知识炸弹型",
+          "hook": "「你知道吗？」开场 + 违反直觉的事实",
+          "structure": "惊人事实(3s) → 原理解释(10s) → 视觉化演示(5s) → 总结(2s)",
+          "emotion_curve": "震惊→理解→恍然大悟",
+          "bgm_style": "悬疑→知识科普BGM",
+          "tags": ["冷知识", "科普", "涨知识"],
+          "example_description": "一个大多数人都不知道但很有意思的事实"
+        },
+        {
+          "id": "knowledge_2",
+          "name": "辟谣/打假型",
+          "hook": "「你可能一直被骗了」",
+          "structure": "常见误区(3s) → 真相揭露(10s) → 证据展示(5s) → 正确做法(2s)",
+          "emotion_curve": "怀疑→震惊→信服",
+          "bgm_style": "悬疑反转",
+          "tags": ["辟谣", "真相", "科普"],
+          "example_description": "纠正一个广泛流传的错误认知"
+        },
+        {
+          "id": "knowledge_3",
+          "name": "一分钟学会型",
+          "hook": "「1分钟教你XXX」",
+          "structure": "效果预览(3s) → 步骤拆解(12s) → 成品展示(3s) → 要点回顾(2s)",
+          "emotion_curve": "吸引→学习→满足",
+          "bgm_style": "轻快教学BGM",
+          "tags": ["教程", "技能", "实用"],
+          "example_description": "短时间教会观众一个实用小技能"
+        }
+      ]
+    },
+    "food": {
+      "name": "美食",
+      "icon": "🍜",
+      "hot_score": 82,
+      "trend_direction": "stable",
+      "templates": [
+        {
+          "id": "food_1",
+          "name": "ASMR解压型",
+          "hook": "食材处理特写 + 清脆音效",
+          "structure": "食材展示(2s) → 过程ASMR(10s) → 成品特写(5s) → 品尝反应(3s)",
+          "emotion_curve": "期待→解压享受→满足",
+          "bgm_style": "纯环境音+轻音乐",
+          "tags": ["ASMR", "解压", "美食制作"],
+          "example_description": "高清美食制作过程，重点放大食物的声音和质感"
+        },
+        {
+          "id": "food_2",
+          "name": "探店测评型",
+          "hook": "「这家评分X.X的店，真的好吃吗？」",
+          "structure": "店铺引入(3s) → 菜品展示(8s) → 真实试吃(6s) → 评分总结(3s)",
+          "emotion_curve": "好奇→期待→真实评价",
+          "bgm_style": "探店Vlog风格",
+          "tags": ["探店", "测评", "美食推荐"],
+          "example_description": "探访一家有争议或高评分店铺，给出真实评价"
+        }
+      ]
+    },
+    "beauty": {
+      "name": "美妆时尚",
+      "icon": "💄",
+      "hot_score": 78,
+      "trend_direction": "up",
+      "templates": [
+        {
+          "id": "beauty_1",
+          "name": "素颜对比型",
+          "hook": "素颜出镜 → 妆容效果",
+          "structure": "素颜(2s) → 过程加速(10s) → 完妆展示(5s) → 对比(3s)",
+          "emotion_curve": "好奇→惊艳→学习欲",
+          "bgm_style": "节奏感→华丽转变",
+          "tags": ["化妆", "变装", "教程"],
+          "example_description": "从素颜到全妆的过程，突出变化对比"
+        },
+        {
+          "id": "beauty_2",
+          "name": "测评避雷型",
+          "hook": "「这个产品真的值得买吗？」",
+          "structure": "产品介绍(3s) → 实测过程(10s) → 效果展示(4s) → 购买建议(3s)",
+          "emotion_curve": "购买欲→理性判断",
+          "bgm_style": "客观测评风",
+          "tags": ["测评", "种草", "避雷"],
+          "example_description": "实测热门产品，告诉你值不值得花钱"
+        }
+      ]
+    },
+    "tech": {
+      "name": "科技数码",
+      "icon": "📱",
+      "hot_score": 75,
+      "trend_direction": "stable",
+      "templates": [
+        {
+          "id": "tech_1",
+          "name": "新奇特产品型",
+          "hook": "「这个XXX居然能...」",
+          "structure": "产品悬念(3s) → 功能展示(10s) → 使用场景(4s) → 评价(3s)",
+          "emotion_curve": "好奇→惊叹→想要",
+          "bgm_style": "科技感电子音乐",
+          "tags": ["数码", "新奇", "好物"],
+          "example_description": "展示一个有趣/实用/黑科技的数码产品"
+        }
+      ]
+    },
+    "pets": {
+      "name": "萌宠",
+      "icon": "🐱",
+      "hot_score": 90,
+      "trend_direction": "up",
+      "templates": [
+        {
+          "id": "pets_1",
+          "name": "拟人化剧情型",
+          "hook": "宠物做出像人一样的行为",
+          "structure": "悬念行为(3s) → 过程(10s) → 主人反应(4s) → 字幕吐槽(3s)",
+          "emotion_curve": "惊讶→可爱→暖心",
+          "bgm_style": "轻快可爱",
+          "tags": ["萌宠", "猫咪", "狗狗", "搞笑"],
+          "example_description": "猫咪突然站起来开门，配上有趣的字幕解读猫的内心戏"
+        },
+        {
+          "id": "pets_2",
+          "name": "成长记录型",
+          "hook": "「从XXX到XXX的变化」",
+          "structure": "第一天(3s) → 成长过程快剪(12s) → 现在(3s) → 情感升华(2s)",
+          "emotion_curve": "可爱→感动→治愈",
+          "bgm_style": "温馨治愈",
+          "tags": ["成长", "宠物", "治愈"],
+          "example_description": "记录宠物从小到大的成长变化"
+        }
+      ]
+    },
+    "vlog": {
+      "name": "生活Vlog",
+      "icon": "🎬",
+      "hot_score": 72,
+      "trend_direction": "stable",
+      "templates": [
+        {
+          "id": "vlog_1",
+          "name": "仪式感早晨/夜晚型",
+          "hook": "极简画面+舒服的环境音",
+          "structure": "起床/开始(2s) → 流程(12s) → 美好瞬间(4s) → 结束画面(2s)",
+          "emotion_curve": "平静→舒适→治愈",
+          "bgm_style": "Lo-fi / 轻音乐",
+          "tags": ["仪式感", "生活方式", "治愈"],
+          "example_description": "记录一个美好早晨或夜晚的仪式感日常"
+        }
+      ]
+    },
+    "story": {
+      "name": "剧情短片",
+      "icon": "🎭",
+      "hot_score": 85,
+      "trend_direction": "up",
+      "templates": [
+        {
+          "id": "story_1",
+          "name": "三幕反转型",
+          "hook": "看似普通，埋下伏笔",
+          "structure": "日常场景+伏笔(5s) → 事件发展(8s) → 反转结局(7s)",
+          "emotion_curve": "平淡→紧张→震惊",
+          "bgm_style": "情绪递进型BGM",
+          "tags": ["反转", "剧情", "短剧"],
+          "example_description": "一个带有意外结局的微型故事"
+        },
+        {
+          "id": "story_2",
+          "name": "情感共鸣型",
+          "hook": "引发共情的场景",
+          "structure": "情感触发场景(5s) → 情节发展(10s) → 情感释放(5s)",
+          "emotion_curve": "共鸣→加深→释放",
+          "bgm_style": "情感钢琴/弦乐",
+          "tags": ["情感", "共鸣", "走心"],
+          "example_description": "一个让人感同身受的情感故事"
+        }
+      ]
+    }
+  },
+  "hook_types": [
+    {"id": "question", "name": "提问式", "example": "「你知道XXX吗？」", "effectiveness": 85},
+    {"id": "violation", "name": "违反直觉", "example": "「99%的人不知道...」", "effectiveness": 90},
+    {"id": "contrast", "name": "画面反差", "example": "前后巨大对比的画面", "effectiveness": 88},
+    {"id": "curiosity", "name": "悬念式", "example": "「接下来发生的事太意外了」", "effectiveness": 92},
+    {"id": "emotional", "name": "情感共鸣", "example": "触动心弦的场景瞬间", "effectiveness": 83}
+  ],
+  "bgm_trends": [
+    {"name": "钢琴轻音乐", "genre": "治愈", "trend": "hot", "suitable_for": ["vlog", "情感共鸣", "成长记录"]},
+    {"name": "搞笑音效包", "genre": "搞笑", "trend": "hot", "suitable_for": ["搞笑", "萌宠"]},
+    {"name": "电子科技感", "genre": "科技", "trend": "rising", "suitable_for": ["科技数码", "知识科普"]},
+    {"name": "国风/古风", "genre": "国潮", "trend": "rising", "suitable_for": ["美妆", "剧情", "美食"]},
+    {"name": "Lo-fi节拍", "genre": "放松", "trend": "stable", "suitable_for": ["vlog", "生活方式"]}
+  ],
+  "rising_topics": [
+    {"topic": "AI+日常生活", "growth_rate": 230, "predicted_peak_days": 7, "category": "tech"},
+    {"topic": "反向消费/省钱", "growth_rate": 185, "predicted_peak_days": 14, "category": "knowledge"},
+    {"topic": "独居生活仪式感", "growth_rate": 160, "predicted_peak_days": 10, "category": "vlog"},
+    {"topic": "宠物行为解读", "growth_rate": 145, "predicted_peak_days": 5, "category": "pets"},
+    {"topic": "3分钟学会XXX", "growth_rate": 130, "predicted_peak_days": 21, "category": "knowledge"},
+    {"topic": "真实素人穿搭", "growth_rate": 120, "predicted_peak_days": 14, "category": "beauty"},
+    {"topic": "情绪管理/心理健康", "growth_rate": 115, "predicted_peak_days": 14, "category": "knowledge"},
+    {"topic": "街头美食测评", "growth_rate": 100, "predicted_peak_days": 7, "category": "food"}
+  ]
+}
